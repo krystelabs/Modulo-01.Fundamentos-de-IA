@@ -132,3 +132,6 @@ Canales: Instagram (publicaciones y stories) y un boletín por correo que sale l
 
 Necesito que realices los guiones (respetando la estructura <Gancho-Contexto-Desarrollo-Llamada a la acción>) y con un formato sugerido, además de que fotos recomiendas mostrar en el video (tomas) y textos.
 Envia todo en texto
+
+
+                    - Elaborado por Xymena Krystel Domínguez Carmona
